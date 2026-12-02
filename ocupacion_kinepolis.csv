@@ -1,32 +1,4 @@
 ﻿fecha,pelicula,hora,hora_fin,duracion_minutos,sala,total,ocupadas,libres,ocupacion
-2026-11-16,La bola negra (sin subtítulos),16:45,19:20,155,11.0,397.0,0.0,397.0,0.0
-2026-11-16,La bola negra (sin subtítulos),20:00,22:35,155,11.0,397.0,2.0,395.0,0.5
-2026-11-16,La bola negra (sin subtítulos),18:00,20:35,155,12.0,414.0,0.0,414.0,0.0
-2026-11-16,La bola negra (sin subtítulos),21:15,23:50,155,12.0,414.0,0.0,414.0,0.0
-2026-11-16,Scrooge y los fantasmas de la Navidad,19:20,21:17,117,4.0,160.0,2.0,158.0,1.25
-2026-11-16,Scrooge y los fantasmas de la Navidad,17:00,18:57,117,7.0,318.0,0.0,318.0,0.0
-2026-11-16,Scrooge y los fantasmas de la Navidad,19:45,21:42,117,7.0,318.0,0.0,318.0,0.0
-2026-11-16,Scrooge y los fantasmas de la Navidad,21:30,23:27,117,1.0,207.0,0.0,207.0,0.0
-2026-11-16,Cómo robar un banco,16:30,18:32,122,8.0,318.0,0.0,318.0,0.0
-2026-11-16,Cómo robar un banco,19:30,21:32,122,8.0,318.0,2.0,316.0,0.63
-2026-11-16,Cómo robar un banco,21:30,23:32,122,3.0,210.0,0.0,210.0,0.0
-2026-11-16,Wild Horse Nine,16:30,18:26,116,6.0,320.0,0.0,320.0,0.0
-2026-11-16,Wild Horse Nine,19:00,20:56,116,6.0,320.0,1.0,319.0,0.31
-2026-11-16,Wild Horse Nine,21:30,23:26,116,6.0,320.0,0.0,320.0,0.0
-2026-11-16,El Gato con Sombrero,17:00,18:54,114,4.0,160.0,0.0,160.0,0.0
-2026-11-16,El Gato con Sombrero,18:00,19:54,114,5.0,315.0,0.0,315.0,0.0
-2026-11-16,Ruega por nosotras,16:30,18:46,136,3.0,210.0,0.0,210.0,0.0
-2026-11-16,Ratones al ataque: Operación Navidad,17:15,18:35,80,1.0,207.0,0.0,207.0,0.0
-2026-11-16,Washington. El origen de un líder,17:30,19:31,121,2.0,207.0,0.0,207.0,0.0
-2026-11-16,Washington. El origen de un líder,20:15,22:16,121,2.0,207.0,0.0,207.0,0.0
-2026-11-16,Victorian Psycho,19:15,20:57,102,1.0,207.0,0.0,207.0,0.0
-2026-11-16,Clayface,20:00,21:48,108,9.0,400.0,0.0,400.0,0.0
-2026-11-16,Wildwood,17:15,19:25,130,9.0,400.0,0.0,400.0,0.0
-2026-11-16,La Odisea,20:45,23:38,173,10.0,342.0,2.0,340.0,0.58
-2026-11-16,VOSE La Odisea,17:00,19:53,173,10.0,342.0,2.0,340.0,0.58
-2026-11-16,En el corazón de la bestia,19:15,20:56,101,3.0,210.0,0.0,210.0,0.0
-2026-11-16,VOSE Godzilla Minus Zero,20:30,22:35,125,5.0,315.0,0.0,315.0,0.0
-2026-11-16,Scrooge y los fantasmas de la Navidad,21:45,23:42,117,4.0,160.0,13.0,147.0,8.12
 2026-11-17,La bola negra (sin subtítulos),18:00,20:35,155,12.0,414.0,23.0,391.0,5.56
 2026-11-17,La bola negra (sin subtítulos),16:45,19:20,155,11.0,397.0,21.0,376.0,5.29
 2026-11-17,La bola negra (sin subtítulos),20:00,22:35,155,11.0,397.0,1.0,396.0,0.25
@@ -555,49 +527,49 @@
 2026-11-30,Hora y veinte,22:00,23:20,80,2.0,207.0,0.0,207.0,0.0
 2026-11-30,Oro sin ley,17:15,19:10,115,1.0,207.0,0.0,207.0,0.0
 2026-11-30,Oro sin ley,20:30,22:25,115,1.0,207.0,0.0,207.0,0.0
-2026-12-01,Los juegos del hambre: Amanecer en la cosecha,20:45,23:15,150,4.0,160.0,2.0,158.0,1.25
-2026-12-01,Los juegos del hambre: Amanecer en la cosecha,17:00,19:30,150,7.0,318.0,5.0,313.0,1.57
-2026-12-01,Los juegos del hambre: Amanecer en la cosecha,20:15,22:45,150,7.0,318.0,12.0,306.0,3.77
-2026-12-01,Los juegos del hambre: Amanecer en la cosecha,18:00,20:30,150,9.0,400.0,7.0,393.0,1.75
+2026-12-01,Los juegos del hambre: Amanecer en la cosecha,20:45,23:15,150,4.0,160.0,9.0,151.0,5.62
+2026-12-01,Los juegos del hambre: Amanecer en la cosecha,17:00,19:30,150,7.0,318.0,31.0,287.0,9.75
+2026-12-01,Los juegos del hambre: Amanecer en la cosecha,20:15,22:45,150,7.0,318.0,25.0,293.0,7.86
+2026-12-01,Los juegos del hambre: Amanecer en la cosecha,18:00,20:30,150,9.0,400.0,21.0,379.0,5.25
 2026-12-01,Los juegos del hambre: Amanecer en la cosecha,21:15,23:45,150,9.0,400.0,0.0,400.0,0.0
-2026-12-01,Hechizo: Bienvenidos a Hexe,18:00,19:50,110,4.0,160.0,4.0,156.0,2.5
-2026-12-01,Hechizo: Bienvenidos a Hexe,17:30,19:20,110,5.0,315.0,0.0,315.0,0.0
-2026-12-01,Ahora los suegros son ellos,17:00,18:45,105,8.0,318.0,15.0,303.0,4.72
-2026-12-01,Ahora los suegros son ellos,19:20,21:05,105,8.0,318.0,22.0,296.0,6.92
-2026-12-01,Ahora los suegros son ellos,21:45,23:30,105,8.0,318.0,4.0,314.0,1.26
-2026-12-01,Scrooge y los fantasmas de la Navidad,20:15,22:12,117,5.0,315.0,2.0,313.0,0.63
-2026-12-01,Scrooge y los fantasmas de la Navidad,16:45,18:42,117,6.0,320.0,5.0,315.0,1.56
-2026-12-01,Las Nuevas Desventuras de Cliff Booth,17:15,19:45,150,10.0,342.0,7.0,335.0,2.05
-2026-12-01,VOSE Las Nuevas Desventuras de Cliff Booth,20:30,22:51,141,10.0,342.0,17.0,325.0,4.97
-2026-12-01,La bola negra (sin subtítulos),17:20,19:55,155,2.0,207.0,16.0,191.0,7.73
-2026-12-01,La bola negra (sin subtítulos),20:45,23:20,155,2.0,207.0,2.0,205.0,0.97
-2026-12-01,Ruega por nosotras,19:05,21:21,136,1.0,207.0,28.0,179.0,13.53
-2026-12-01,El Director,19:30,21:25,115,6.0,320.0,36.0,284.0,11.25
-2026-12-01,Oro sin ley,16:30,18:25,115,1.0,207.0,23.0,184.0,11.11
+2026-12-01,Hechizo: Bienvenidos a Hexe,18:00,19:50,110,4.0,160.0,6.0,154.0,3.75
+2026-12-01,Hechizo: Bienvenidos a Hexe,17:30,19:20,110,5.0,315.0,2.0,313.0,0.63
+2026-12-01,Ahora los suegros son ellos,17:00,18:45,105,8.0,318.0,91.0,227.0,28.62
+2026-12-01,Ahora los suegros son ellos,19:20,21:05,105,8.0,318.0,37.0,281.0,11.64
+2026-12-01,Ahora los suegros son ellos,21:45,23:30,105,8.0,318.0,7.0,311.0,2.2
+2026-12-01,Scrooge y los fantasmas de la Navidad,20:15,22:12,117,5.0,315.0,4.0,311.0,1.27
+2026-12-01,Scrooge y los fantasmas de la Navidad,16:45,18:42,117,6.0,320.0,24.0,296.0,7.5
+2026-12-01,Las Nuevas Desventuras de Cliff Booth,17:15,19:45,150,10.0,342.0,18.0,324.0,5.26
+2026-12-01,VOSE Las Nuevas Desventuras de Cliff Booth,20:30,22:51,141,10.0,342.0,26.0,316.0,7.6
+2026-12-01,La bola negra (sin subtítulos),17:20,19:55,155,2.0,207.0,41.0,166.0,19.81
+2026-12-01,La bola negra (sin subtítulos),20:45,23:20,155,2.0,207.0,7.0,200.0,3.38
+2026-12-01,Ruega por nosotras,19:05,21:21,136,1.0,207.0,58.0,149.0,28.02
+2026-12-01,El Director,19:30,21:25,115,6.0,320.0,75.0,245.0,23.44
+2026-12-01,Oro sin ley,16:30,18:25,115,1.0,207.0,132.0,75.0,63.77
 2026-12-01,Oro sin ley,21:50,23:45,115,1.0,207.0,5.0,202.0,2.42
-2026-12-01,Hora y veinte,22:00,23:20,80,6.0,320.0,1.0,319.0,0.31
-2026-12-01,Hora y veinte,17:00,18:20,80,3.0,210.0,3.0,207.0,1.43
-2026-12-01,El Cascanueces,20:15,22:35,140,3.0,210.0,2.0,208.0,0.95
-2026-12-01,Los juegos del hambre: Amanecer en la cosecha,20:45,23:15,150,4,160.0,9.0,151.0,5.62
-2026-12-01,Los juegos del hambre: Amanecer en la cosecha,17:00,19:30,150,7,318.0,31.0,287.0,9.75
-2026-12-01,Los juegos del hambre: Amanecer en la cosecha,20:15,22:45,150,7,318.0,25.0,293.0,7.86
-2026-12-01,Los juegos del hambre: Amanecer en la cosecha,18:00,20:30,150,9,400.0,21.0,379.0,5.25
-2026-12-01,Los juegos del hambre: Amanecer en la cosecha,21:15,23:45,150,9,400.0,0.0,400.0,0.0
-2026-12-01,Hechizo: Bienvenidos a Hexe,18:00,19:50,110,4,160.0,6.0,154.0,3.75
-2026-12-01,Hechizo: Bienvenidos a Hexe,17:30,19:20,110,5,315.0,2.0,313.0,0.63
-2026-12-01,Ahora los suegros son ellos,17:00,18:45,105,8,318.0,91.0,227.0,28.62
-2026-12-01,Ahora los suegros son ellos,19:20,21:05,105,8,318.0,37.0,281.0,11.64
-2026-12-01,Ahora los suegros son ellos,21:45,23:30,105,8,318.0,7.0,311.0,2.2
-2026-12-01,Scrooge y los fantasmas de la Navidad,20:15,22:12,117,5,315.0,4.0,311.0,1.27
-2026-12-01,Scrooge y los fantasmas de la Navidad,16:45,18:42,117,6,320.0,24.0,296.0,7.5
-2026-12-01,Las Nuevas Desventuras de Cliff Booth,17:15,19:45,150,10,342.0,18.0,324.0,5.26
-2026-12-01,VOSE Las Nuevas Desventuras de Cliff Booth,20:30,22:51,141,10,342.0,26.0,316.0,7.6
-2026-12-01,La bola negra (sin subtítulos),17:20,19:55,155,2,207.0,41.0,166.0,19.81
-2026-12-01,La bola negra (sin subtítulos),20:45,23:20,155,2,207.0,7.0,200.0,3.38
-2026-12-01,Ruega por nosotras,19:05,21:21,136,1,207.0,58.0,149.0,28.02
-2026-12-01,El Director,19:30,21:25,115,6,320.0,75.0,245.0,23.44
-2026-12-01,Oro sin ley,16:30,18:25,115,1,207.0,132.0,75.0,63.77
-2026-12-01,Oro sin ley,21:50,23:45,115,1,207.0,5.0,202.0,2.42
-2026-12-01,Hora y veinte,22:00,23:20,80,6,320.0,0.0,320.0,0.0
-2026-12-01,Hora y veinte,17:00,18:20,80,3,210.0,29.0,181.0,13.81
-2026-12-01,El Cascanueces,20:15,22:35,140,3,210.0,4.0,206.0,1.9
+2026-12-01,Hora y veinte,22:00,23:20,80,6.0,320.0,0.0,320.0,0.0
+2026-12-01,Hora y veinte,17:00,18:20,80,3.0,210.0,29.0,181.0,13.81
+2026-12-01,El Cascanueces,20:15,22:35,140,3.0,210.0,4.0,206.0,1.9
+2026-12-02,Los juegos del hambre: Amanecer en la cosecha,17:00,19:30,150,7,318.0,24.0,294.0,7.55
+2026-12-02,Los juegos del hambre: Amanecer en la cosecha,20:15,22:45,150,7,318.0,56.0,262.0,17.61
+2026-12-02,Los juegos del hambre: Amanecer en la cosecha,20:45,23:15,150,4,160.0,7.0,153.0,4.38
+2026-12-02,Los juegos del hambre: Amanecer en la cosecha,18:00,20:30,150,9,400.0,21.0,379.0,5.25
+2026-12-02,Los juegos del hambre: Amanecer en la cosecha,21:15,23:45,150,9,400.0,40.0,360.0,10.0
+2026-12-02,VOSE Los juegos del hambre:Amanecer en la cose,20:30,23:00,150,3,210.0,20.0,190.0,9.52
+2026-12-02,Hechizo: Bienvenidos a Hexe,17:30,19:20,110,5,315.0,5.0,310.0,1.59
+2026-12-02,Hechizo: Bienvenidos a Hexe,20:15,22:05,110,5,315.0,6.0,309.0,1.9
+2026-12-02,Hechizo: Bienvenidos a Hexe,18:00,19:50,110,4,160.0,6.0,154.0,3.75
+2026-12-02,Ahora los suegros son ellos,17:00,18:45,105,8,318.0,4.0,314.0,1.26
+2026-12-02,Ahora los suegros son ellos,19:20,21:05,105,8,318.0,10.0,308.0,3.14
+2026-12-02,Ahora los suegros son ellos,21:45,23:30,105,8,318.0,10.0,308.0,3.14
+2026-12-02,Scrooge y los fantasmas de la Navidad,19:00,20:57,117,6,320.0,19.0,301.0,5.94
+2026-12-02,Scrooge y los fantasmas de la Navidad,21:45,23:42,117,6,320.0,0.0,320.0,0.0
+2026-12-02,Las Nuevas Desventuras de Cliff Booth,17:15,19:45,150,10,342.0,0.0,342.0,0.0
+2026-12-02,VOSE Las Nuevas Desventuras de Cliff Booth,20:30,22:51,141,10,342.0,14.0,328.0,4.09
+2026-12-02,La bola negra (sin subtítulos),18:45,21:20,155,2,207.0,22.0,185.0,10.63
+2026-12-02,Ruega por nosotras,17:30,19:46,136,3,210.0,8.0,202.0,3.81
+2026-12-02,El Director,16:30,18:25,115,6,320.0,4.0,316.0,1.25
+2026-12-02,Oro sin ley,17:15,19:10,115,1,207.0,0.0,207.0,0.0
+2026-12-02,Oro sin ley,20:30,22:25,115,1,207.0,3.0,204.0,1.45
+2026-12-02,Hora y veinte,16:30,17:50,80,2,207.0,2.0,205.0,0.97
+2026-12-02,Hora y veinte,22:00,23:20,80,2,207.0,4.0,203.0,1.93
